@@ -1,0 +1,9 @@
+En esta página se registrarán los prompts de Copilot. El formato que se seguirá será el siguiente:
+
+- #ID
+- Fichero y lugar donde se ha usado
+- Prompt usado
+
+Donde “ID” corresponde al número siguiente al último que haya en el documento, y servirá para hacer referencias sobre este.
+
+---
