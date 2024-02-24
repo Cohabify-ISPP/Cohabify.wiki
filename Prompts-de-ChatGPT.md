@@ -7,3 +7,7 @@ En esta página se registrarán los prompts de ChatGPT. El formato que se seguir
 Donde “ID” corresponde al número siguiente al último que haya en el documento, y servirá para hacer referencias sobre este, y lugar se refiere a la función de código o sección del documento donde ha sido usado.
 
 ---
+
+#1
+Archivo:backend/src/main/java/org/ispp4/cohabify/utils/Global.java
+Enlace: https://chat.openai.com/share/9bda96f7-9e67-40ca-8ea3-04b186761cfb
