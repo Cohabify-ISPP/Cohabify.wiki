@@ -8,6 +8,8 @@ Donde “ID” corresponde al número siguiente al último que haya en el docume
 
 ---
 
-#1
+# 1
+
 Archivo:backend/src/main/java/org/ispp4/cohabify/utils/Global.java
+
 Enlace: https://chat.openai.com/share/9bda96f7-9e67-40ca-8ea3-04b186761cfb
