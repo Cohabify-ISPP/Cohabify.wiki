@@ -13,3 +13,9 @@ Donde “ID” corresponde al número siguiente al último que haya en el docume
 Archivo:backend/src/main/java/org/ispp4/cohabify/utils/Global.java
 
 Enlace: https://chat.openai.com/share/9bda96f7-9e67-40ca-8ea3-04b186761cfb
+
+# 2
+
+Archivo:frontend/src/components/houseAdvertisement/HouseAdvertisementDetails.vue
+
+Enlace: https://chat.openai.com/share/77d999f0-aec0-4e06-a3ca-d12c4b0024a9
