@@ -43,4 +43,4 @@ Prompt: Manejo de datos en el backend para el Post
 
 Archivo:  backend/src/main/org/ispp4/cohabify/house/House.java
 
-Prompt: error: Numeric value (12345678901234567000) out of range of long (-9223372036854775808 - 9223372036854775807)]
+Prompt: Error = Numeric value (12345678901234567000) out of range of long (-9223372036854775808 - 9223372036854775807)]
