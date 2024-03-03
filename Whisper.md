@@ -1,0 +1,1 @@
+Whisper es un sistema de inteligencia artificial desarrollado por OpenAI que se utiliza para transcribir archivos de audio a texto.
