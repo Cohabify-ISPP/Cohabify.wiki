@@ -17,7 +17,7 @@ Presentación de clase 2 (aula H1.10)
 
 Fecha: 13/02/2024
 
-Somos el grupo 4 y vamos a hacer la segunda presentación de nuestra aplicación co-op file.
+Resultado: Somos el grupo 4 y vamos a hacer la segunda presentación de nuestra aplicación co-op file.
 Vamos a ir con una estructura similar a la de la primera vez.
 Y vamos a ir hablando sobre el mercado, el cliente, nuestro producto, nuestro equipo
 y finalmente enseñaremos los mofas que tenemos ahora.
