@@ -62,4 +62,5 @@ Prompt: Hazme el metodo del controller para que funcione con @PostMapping("/adve
 # 9
 
 Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
+
 Prompt: Haz que funcione el boton onCancel y que te pregunte si salir 
