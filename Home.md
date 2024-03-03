@@ -1,4 +1,4 @@
-# Welcome to the CohabifyBackend wiki!
+# Welcome to the Cohabify wiki!
 
 Aquí puedes consultar nuestras entradas para el uso de inteligencia artificial como Copilot, ChatGPT o Whisper:
 
