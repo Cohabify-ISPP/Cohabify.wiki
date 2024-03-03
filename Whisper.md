@@ -3,7 +3,7 @@ Whisper es un sistema de inteligencia artificial desarrollado por OpenAI que se 
 En esta página se registrarán las transcripciones de OpenAI. El formato que se seguirá será el siguiente:
 
 - #ID
-- Lugar de la Transcripción
+- Lugar
 - Fecha
 - Resultado de la transcripción de Whisper
 
@@ -13,7 +13,7 @@ Donde “ID” corresponde al número siguiente al último que haya en el docume
 
 # 1
 
-Presentación de clase 2 (aula H1.10)
+Lugar: Presentación de clase 2 (aula H1.10)
 
 Fecha: 13/02/2024
 
