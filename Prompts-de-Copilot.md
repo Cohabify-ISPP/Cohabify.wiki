@@ -53,7 +53,7 @@ Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
 Prompt: Error = Cannot construct instance of `java.util.ArrayList` (although at least one Creator exists): no String-argument constructor/factory method to deserialize from String value ('NATURAL_GAS')] 
 
 
-# 7
+# 8
 
 Archivo: backend/src/main/org/ispp4/cohabify/house/HouseController.java
 
