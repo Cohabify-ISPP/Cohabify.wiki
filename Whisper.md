@@ -12,7 +12,7 @@ Donde “ID” corresponde al número siguiente al último que haya en el docume
 
 # 1
 
-Presentación de clase 2
+Presentación de clase 2 (aula H1.10)
 
 Fecha: 13/02/2024
 
