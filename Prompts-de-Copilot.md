@@ -46,7 +46,7 @@ Archivo:  backend/src/main/org/ispp4/cohabify/house/House.java
 Prompt: Error = Numeric value (12345678901234567000) out of range of long (-9223372036854775808 - 9223372036854775807)]
 
 
-# 6
+# 7
 
 Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
 
