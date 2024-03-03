@@ -6,7 +6,7 @@ En esta página se registrarán las transcripciones de OpenAI. El formato que se
 - Lugar de la Transcripcion
 - Fecha
 
-Donde “ID” corresponde al número siguiente al último que haya en el documento, y servirá para hacer referencias sobre este.
+Donde “ID” corresponde al número siguiente al último que haya en el documento, y servirá para hacer referencias sobre este. El lugar es el sitio donde se graba este y la fecha es el momento en el que se graba este audio
 
 ---
 
