@@ -5,9 +5,9 @@ En esta página se registrarán las transcripciones de OpenAI. El formato que se
 - #ID
 - Lugar
 - Fecha
-- Resultado de la transcripción de Whisper
+- Resultado
 
-Donde “ID” corresponde al número siguiente al último que haya en el documento, y servirá para hacer referencias sobre este. El lugar es el sitio donde se graba este y la fecha es el momento en el que se graba este audio.
+Donde “ID” corresponde al número siguiente al último que haya en el documento, y servirá para hacer referencias sobre este. El lugar es el sitio donde se graba este y la fecha es el momento en el que se graba este audio. Resultado es el texto que devuelve el modelo de Whisper al pasarle el audio.
 
 ---
 
