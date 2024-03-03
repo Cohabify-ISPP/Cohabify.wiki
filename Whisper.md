@@ -1,1 +1,260 @@
 Whisper es un sistema de inteligencia artificial desarrollado por OpenAI que se utiliza para transcribir archivos de audio a texto.
+
+En esta página se registrarán las transcripciones de OpenAI. El formato que se seguirá será el siguiente:
+
+- #ID
+- Lugar de la Transcripcion
+- Fecha
+
+Donde “ID” corresponde al número siguiente al último que haya en el documento, y servirá para hacer referencias sobre este.
+
+---
+
+# 1
+
+Presentación de clase 2
+
+Fecha: 13/02/2024
+
+Somos el grupo 4 y vamos a hacer la segunda presentación de nuestra aplicación co-op file.
+Vamos a ir con una estructura similar a la de la primera vez.
+Y vamos a ir hablando sobre el mercado, el cliente, nuestro producto, nuestro equipo
+y finalmente enseñaremos los mofas que tenemos ahora.
+Empezaremos con el mercado y básicamente co-op file es una plataforma que permite a las personas
+buscar compañeros de piso de forma que se semejenarán sus particularidades y sus gustos y preferencias.
+De forma que enfocaremos esta aplicación a lo que es la experiencia de su año
+para que facilitemos lo más posible esta posibilidad.
+Esta idea la vamos a fundamentar en cuatro pilares, que son la afinidad, la disponibilidad, la eficiencia y el mass-making.
+Con respecto a la afinidad, como ya se comentó en la primera sesión, vamos a utilizar un sistema de etiquetas y filtros
+que permita a las personas encontrar a los que más se adecuen a ellos mismos
+y de forma que no tengan que estar buscando, hablando con gente que nos interesa y perdiendo tiempo básicamente.
+Con respecto a la disponibilidad, la idea principal es que las personas puedan poner los anuncios cuando quieran
+de forma que detallen en ese anuncio lo que a ellos les interesa encontrar.
+No vayas a poner busco compañero o no, puedes especificar si quieren un compañero tal y cual, que para eso no es este sistema.
+Con respecto a la eficiencia, al hacerlo de esta manera evitamos que la gente tenga que estar filtrando ellos mismos
+lo que quiera encontrar, de forma que pierda menos tiempo y se haga todo bastante más a medio.
+Y con respecto a una aspecto que no tengo mucho más a ver, básicamente es el concepto de lo que estamos haciendo nosotros,
+unir a usuarios de forma fácil y sencilla.
+Ahora, vamos a hacer un análisis de los competidores, comparándolos con ellos.
+Hemos cogido tres que son, yo creo, los más importantes.
+No sé si estáis rumi ni alonges, pero hay muchos más.
+Hay rungo, rumi, idealista, pero bueno, hemos cogido estos porque son los más relevantes en el mercado.
+Entonces, en esta primera diapositiva nos centramos sobre todo en aspectos que compartimos con ellos,
+excepto este primer diseño que tenemos por rango, que es algo que nosotros queremos implementar para que,
+si buscas PISO en BAMI, no te salga alguien de él.
+El resto de características son cosas que compartimos con la mayoría de la competencia,
+perfiles de compañeros de cuarto, algoritmos de más medio, identidad, búsquedas avanzadas,
+son cosas que la mayoría de la gente tiene y queremos recalcar que nosotros también lo vamos a tener.
+Ahora, en esta primera diapositiva vamos a explicar un poco en qué nos diferenciamos en el mercado de PISO.
+Estadísticas avanzadas, ¿qué nos referimos a esto?
+Básicamente, vamos a tener una ventanita, si es propietario, en la que vas a poder gestionar un poquito los PISO que tú tienes.
+Entonces vas a ver los integrantes que están en el PISO, lo que está generando, cosas así.
+Luego, perfil de tallera y etiquetado, es lo que me he repetido muchas veces y lo voy a poner otra vez,
+es filtros y etiquetas y charcruples.
+Queremos hacer muchos ejercicios en esto porque también vamos a permitir que no tengas que dar datos tuyos como tal
+respecto a lo que tú quieras dar.
+Entonces no vas a tener que pasar un número para hablar por WhatsApp, no vas a tener que pasar por correo, nada.
+Desde la propia aplicación vas a poder charlar con tus futuros compañeros.
+Ahora, con respecto al cliente, es un punto importante que se queda el tema la última vez.
+No tenemos cliente como tal.
+No es una salida principal tener una empresa a la que vender nuestro producto o alguien que vaya a comprar nuestro producto.
+Esto nos promueve de dónde vamos a sacar las remuneraciones de los usuarios utilizando esta aplicación
+y no, por ejemplo, de que un idealista quiera comprarnos cualquier cosa.
+Yo soy María Márquez y voy a decir un poco más de nuestro producto en detalle.
+Esta gráfica que vemos aquí, como la semana pasada no quedó muy clara,
+que apenas referíamos con la búsqueda activa y la búsqueda pasiva, lo voy a explicar un poco más en detalle.
+Aquí nos referimos con búsqueda pasiva.
+En la búsqueda pasiva tanto los usuarios y los dueños como los usuarios de inquilinos,
+ya sea si están buscando habitación o compañeros, tú lo que publicas es que están buscando,
+pero no te realizas, o sea, no realizas el esfuerzo de buscar el dueño.
+Mientras que la búsqueda activa, en lugar de publicar buenas noticias,
+te dedicas a buscar en los anuncios que ya están creados y a partir de ahí encontrarías,
+ya sea el inquilino en caso de ser el dueño o la habitación con un compañero de piso en caso de ser el inquilino.
+En respecto al presupuesto temporal, hemos entendido,
+efectivamente, el tiempo que habíamos calculado anteriormente,
+que en el tiempo de la clase fue el trabajo en casa,
+pero en lugar de hacer lo mismo que la última vez, que era repartirlo
+en un número de rumbo de la red web, hemos decidido repartirlo por horas,
+porque hemos desassociado la idea del rol de las personas.
+Ya que queremos que varias personas realicen el mismo rol a lo largo del tiempo.
+En salida positiva, la que voy a pasar, porque vamos a verlo en lo mismo de la última vez,
+en salida positiva, la que voy a pasar, porque vamos a verlo en lo mismo de la última vez,
+es básicamente calcular el total del coche del trabajo de los colegios,
+que en nuestro caso sería 50.896 cuando le añadimos un 5% de contingencia.
+Ahora, respecto al tecido, ¿dónde vamos a bajar al último punto?
+Primero, decir que hemos realizado muchas estimaciones,
+de las que no voy a entrar muy en detalle, pero que si tenéis dudas podéis preguntar al respecto.
+En cuanto a la máquina, hemos decidido utilizar el clave estándar 2x de 0.1,
+¿por qué? El costo máximo de tener un dyno,
+que para el fenómeno central y en el conjunto de los componentes de servidor,
+es de 50 dólares en un mes.
+Si os fijáis, los gastos mensuales suben a 64, ¿por qué?
+Porque hemos calculado también la manera en que tendremos máxima concurrencia
+y hemos considerado que en esa hora, necesitaríamos tener dos dyno activos.
+Por lo tanto, el costo ha sido de alrededor de 60 euros.
+En cuanto al fonte, hemos decidido utilizar el clave estándar de NR-Define,
+que salía a 19 dólares cumpliendo.
+¿Por qué hemos decidido utilizar eso?
+Porque hemos calculado alrededor de unos 10.000 usuarios al mes
+y calculando unas 60 ediciones al día por cada uno de esos usuarios,
+era el plan que más se adecuaba a nuestra necesidad de agua.
+Siempre hay posibilidad de cambiarlo según la demanda.
+Este nos permite recordar que un terabyte por los 19 dólares cumpliendo
+y, lo dicho, siempre se puede anotar si vemos que el caso es un valor mínimo.
+Para el almacenamiento, vamos a usar el pongo de veazlas.
+Queremos usar el pongo de veazlas porque es desarrollador
+y saldría por 29 dólares al mes.
+¿Por qué hemos decidido utilizar este?
+Porque con los cálculos que hemos realizado,
+nos permitiría almacenar un total de 2 millones de ediciones al mes.
+Pero, lo dicho, no estamos vinculados a ello.
+Siempre podemos cambiarlo en el caso de mayor demanda.
+Y, finalmente, para la verificación de los usuarios,
+hemos decidido usar el usuario que tiene un coste de 0,05 por verificación de ese mes.
+Y hemos calculado este coste para unos 50.000 usuarios
+porque, aunque hemos calculado que serán unos 10.000 usuarios al mes,
+calculando en ese 10.000 usuarios que van a estar registrados,
+usuarios que no van a estar registrados y usuarios repudentes.
+Por tanto, hemos querido que 50.000 era un número bastante adituado.
+Como podemos observar el tecido del primer año, redondeado,
+el presupuesto es de alrededor de 4.211.
+Ahora, ¿cómo planteamos mantener la aplicación al frente?
+Vamos a explicar el pricing.
+Siempre es verdad que la semana pasada planteábamos ver a detener el plan de precios,
+pero a la hora de desarrollarlo hemos considerado que realmente no lo preguntamos.
+¿Cómo lo vamos a intentar en monetización de la aplicación?
+Primero, vamos a permitir la promoción de una publicación durante 24 horas,
+tanto para los usuarios con el propiedad de inscripción como con el propiedad de dueño.
+Y para el rol de dueño también permitimos una publicación gratuita promocionada al mes.
+Ahora, para obtener el rol del propietario de dueño
+tendría que pagar un coste base de 15 euros más un 5 euros que ha tenido por cada vivienda.
+Vale, con los datos que hemos dado.
+Hemos estimado 10.000 usuarios mensuales,
+de los cuales creemos que habrá un total de 5% de usuarios de pago.
+Dentro de esto, hemos pensado que podrían llegar a ser 150 propietarios
+y 350 personas con un compañero y o habitación.
+Por lo tanto, dentro de estos propietarios si calculamos más o menos
+según el número de viviendas que tenga,
+poniendo en el caso de que tenga 20 usuarios, tenga 2 o más viviendas,
+nos saldría un beneficio de 3400 por mes,
+porque el beneficio mensual es de alrededor de 350.
+En cuanto a los riesgos, estamos inventando unos 10 riesgos en el proyecto
+y los hemos clasificado por probabilidades de impacto,
+que están en un rango de 1 y 5.
+El producto de estos valores nos da un factor
+y a eso, en base a la probabilidad de impacto, también se le asigna
+una prioridad, que es un valor cualitativo
+y a partir de eso cambiamos formalizando un plan de contingencia para cada riesgo.
+Primero, tenemos el desconocimiento de parte de las tecnologías por el equipo.
+En este caso, tiene una probabilidad de que haya un impacto en el medio,
+lo que lo convierte en un riesgo peligroso y con una prioridad muy alta.
+En caso de que ocurra, formaremos al equipo las tecnologías que sean necesarias.
+Luego tenemos que un entregable no se alcance por las tecnologías exactas de trabajo,
+en este caso se volverán a tomar las tareas pero de forma más detallada.
+En caso de que haya un movimiento bajo del grupo de los miembros del equipo,
+a ese miembro se le informará de lo que se espera de él
+y se monitorizará sus tareas.
+Si hay algún conflicto en el equipo, o si hay alguna falta de comunicación,
+se dan los crew managers, que son nuestros coordinadores,
+los que se encargarán de llevar todo y gestionarlo.
+Estos riegos son un poco más de la parte de código,
+vemos que si el test imprimer acá hay muchos defectos,
+pues se intenta refactorizar y mirar las cosas a ver qué es lo que falla.
+Si nos faltan estándares que provocan una baja bandera de habilidad,
+pues lo que habremos será definir esos estándares,
+o adaptar a nuevas habilidades que han hecho,
+y si no nos podemos adaptar al modelo crew manager que tenemos ahora mismo,
+pues estos irán rotando, o iremos rotando equipos,
+y intentaremos que cada uno esté trabajando de la mejor forma posible.
+Y si hay falta de automatización de pruebas, se realizará,
+y si el último, el más importante, si aparece en el mercado una aplicación,
+que es Simuladre, que hay otras cosas similares,
+pues realizaremos ahora el Simuladre y intentaremos mejorar
+nuestro producto a la medida de lo posible.
+En cuanto a los Simuladres nos vamos a centrar en tres pilares,
+que van a ser, asegurar que las habilidades existen mediante el transporte,
+que los usuarios se verifiquen mediante SMS,
+y por último poner Captcha para los bots que puedan haber
+para definir cualquier probabilidad.
+Por último vamos a hablar del equipo, esta es nuestra materia de clasic,
+estos son los proyectos que vamos a tener ahora mismo,
+y bueno, en general el group manager va a ser el responsable de todo,
+y la empresa va a realizar su grupo varios roles,
+informando y consultando al resto de la medida de los usuarios,
+siempre informando al secretario que atulta las cosas.
+Por ejemplo, en el diseño del sistema, el group manager el encargado,
+y entonces se consulta sin forma, a ver si hay requisitos,
+el group manager es responsable, al resto se consulta,
+y ahí está el responsable de la tendencia.
+Y por último hacer más de lo mismo, se puede faltar el mantenimiento
+que lo organizan los programadores y los administradores de la base de datos,
+no hay ningún otro rol porque ya está el proyecto terminado y no haría falta,
+y bueno, las comunitaciones son interesadas que son lo que usa el group manager.
+Este es nuestro esquema de clasic de la primera semana que no lo pusimos,
+usamos un total de 69 horas por usuario,
+y esto es el de la segunda semana.
+En este caso hemos gastado 127 horas,
+y por último el primer argument es algo que ya hemos firmado
+por cada uno de los miembros, y lo tenemos ahí todos guardados,
+y en caso de que alguno no se cumpla, pues será los group managers,
+los encargados de gestionarlo, controlarlo,
+y adquirar medidas necesarias si se dieran de esa forma.
+Y ahora os vamos a enseñar los mocas que tenemos.
+Para los mocas, básicamente tenemos una ventana de inicio de sesión
+y registro estándar por los tonos de nuestra aplicación,
+esto sería un mic en inicio de sesión,
+en la pantalla principal de la aplicación tenemos búsqueda de cuatro tipos,
+tenemos encuentra tu piso, encuentra un compañero y se busca compañeros,
+estos son específicas para lo que a cada uno le interesa,
+y luego está la ventana de búsqueda general que básicamente es por búsqueda semántica,
+o sea, sale todo.
+Entonces, con respecto a la búsqueda de pisos,
+sería este formato, el que se adquiran los groups al lado,
+los cinturistas aplicando al otro,
+y si le diéramos a los detalles de un piso, por ejemplo,
+de la mansión agujedor,
+veríamos más en detalle cómo sería 64 dormitorios,
+4 baños, unos 4 metros cuadrados, una descripción,
+y la cantidad de ingresos.
+Encuentra un compañero.
+Esto sería también similar a la de búsqueda de pisos,
+pero en este caso tenemos los compañeros que están ahora mismo buscándonos.
+También tenemos aquí por ejemplo sus filtros,
+si soy sin LGTB Friendly, si tengo unas cosas sin Puma y si no,
+y también podemos darle detalles a algunos usuarios,
+y tenemos varias cosas aquí.
+Tenemos me gustas de anteriores compañeros
+que me han dicho que esta persona me ha quedado muy bien,
+ha sido muy majo durante el tiempo que está en el piso.
+También puedes dejar un comentario diciendo que me hacía una comida todos los días,
+la leche,
+y los pies que tenéis en común con respecto a tus preferencias y las suyas.
+Y se buscan compañeros, básicamente son gente que ya tiene su piso,
+y buscan más gente.
+Por ejemplo, en este piso de la reloj está el malo Óleo y la Piedra,
+buscando compañeros.
+Entonces, si te interesa,
+pues le abres el chat.
+Entonces, te puedes buscar por pisos, por compañeros o por inquilinos,
+ya sea individuo o local,
+y el formato de chat estándar,
+como cualquier aplicación de WhatsApp o Telegram,
+el mensaje instantáneo.
+Ahora, con respecto al perfil,
+podemos ver puramente todos tus datos,
+y además de esos datos puedes editarlos
+para modificarlo como te parezca.
+Muchas gracias.
+¿Alguna pregunta?
+Son un pequeño contexto al principio,
+pero es muy incómodo vosotros tres ahí arriba,
+la presentación y la sala de exiliación,
+en vez de esa cuenta que se pasa hace poco.
+Por lo cual, del inicio a lo mejor hubiésemos...
+Ya, no estamos en el momento de la hora,
+que es el último de hoy.
+¿Puedo comentar, compañeros,
+que es el último de hoy?
+El mensaje es el último de hoy,
+más o menos el último de hoy.
+¡Muchas gracias!
