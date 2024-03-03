@@ -51,3 +51,10 @@ Prompt: Error = Numeric value (12345678901234567000) out of range of long (-9223
 Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
 
 Prompt: Error = Cannot construct instance of `java.util.ArrayList` (although at least one Creator exists): no String-argument constructor/factory method to deserialize from String value ('NATURAL_GAS')] 
+
+
+# 7
+
+Archivo: backend/src/main/org/ispp4/cohabify/house/HouseController.java
+
+Prompt: Hazme el metodo del controller para que funcione con @PostMapping("/advertisement")
