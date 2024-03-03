@@ -36,4 +36,4 @@ Prompt: Centrar un div
 
 Archivo:  frontend/src/components/houseAdvertisement/CreateHouse.vue
 
-Manejo de datos en el backend para el Post
+Prompt: Manejo de datos en el backend para el Post
