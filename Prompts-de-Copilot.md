@@ -18,4 +18,4 @@ Prompt: quiero que este div al hacer click te lleve a /advertisements/houses/id 
 
 Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
 
-Prompt: <select id="tags" name="tags" v-model="tags" v-for="(tag, index) in tags" :key="index" class="form-select" size="3" multiple aria-label="Size 3 select example"> Esta bien?
+Prompt: Dame el codigo completo del select v-model para una referencia de MongoDb a un lista de Tags
