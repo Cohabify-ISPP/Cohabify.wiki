@@ -25,3 +25,9 @@ Prompt: Dame el codigo completo del select v-model para una referencia de MongoD
 Archivo:  frontend/src/components/houseAdvertisement/CreateHouse.vue
 
 Prompt: Error = 2024-03-02T13:15:07.376+01:00  WARN 19752 --- [nio-8080-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authentication.BadCredentialsException: Bad credentials]
+
+# 4
+
+Archivo:  frontend/src/components/houseAdvertisement/CreateHouse.vue
+
+Prompt: Centrar un div
