@@ -5,3 +5,5 @@ Aquí puedes consultar nuestras entradas para el uso de inteligencia artificial 
 * [Prompts ChatGPT](https://github.com/Cohabify/Cohabify/wiki/Prompts-de-ChatGPT)
 
 * [Prompts Copilot](https://github.com/Cohabify/Cohabify/wiki/Prompts-de-Copilot)
+
+* [Transcription Whisper](https://github.com/Cohabify/Cohabify/wiki/Whisper)
