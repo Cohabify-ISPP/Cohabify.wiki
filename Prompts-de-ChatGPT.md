@@ -30,10 +30,10 @@ Enlace: https://chat.openai.com/share/57b5aaf8-3573-49ee-983e-131cda16627a
 
 Archivo:frontend/src/components/houseAdvertisement/CreateHouse.vue
 
-Enlace: https://chat.openai.com/share/1d30eeed-060c-4eb6-b16a-88d733d3e864
+Enlace: https://chat.openai.com/share/829a9b4d-52d4-4a6c-a4b6-48a7d16d97f2
 
 # 5
 
 Archivo:frontend/src/components/houseAdvertisement/CreateHouse.vue
 
-Enlace: https://chat.openai.com/share/27c77c46-6c8b-417b-93a0-2494b5e75cd8
+Enlace: https://chat.openai.com/share/0744d3dc-ea41-43dd-b44d-185e24b0d177
