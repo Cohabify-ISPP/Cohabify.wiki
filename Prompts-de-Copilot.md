@@ -31,3 +31,9 @@ Prompt: Error = 2024-03-02T13:15:07.376+01:00  WARN 19752 --- [nio-8080-exec-7] 
 Archivo:  frontend/src/components/houseAdvertisement/CreateHouse.vue
 
 Prompt: Centrar un div
+
+# 5
+
+Archivo:  frontend/src/components/houseAdvertisement/CreateHouse.vue
+
+Manejo de datos en el backend para el Post
