@@ -6,4 +6,4 @@ Aquí puedes consultar nuestras entradas para el uso de inteligencia artificial 
 
 * [Prompts Copilot](https://github.com/Cohabify/Cohabify/wiki/Prompts-de-Copilot)
 
-* [Transcription of Whisper](https://github.com/Cohabify/Cohabify/wiki/Transcription-of-Whisper)
+* [Transcriptions of Whisper](https://github.com/Cohabify/Cohabify/wiki/Transcription-of-Whisper)
