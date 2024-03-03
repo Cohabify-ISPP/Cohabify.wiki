@@ -58,3 +58,8 @@ Prompt: Error = Cannot construct instance of `java.util.ArrayList` (although at 
 Archivo: backend/src/main/org/ispp4/cohabify/house/HouseController.java
 
 Prompt: Hazme el metodo del controller para que funcione con @PostMapping("/advertisement")
+
+# 9
+
+Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
+Prompt: Haz que funcione el boton onCancel y que te pregunte si salir 
