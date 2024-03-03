@@ -37,3 +37,10 @@ Prompt: Centrar un div
 Archivo:  frontend/src/components/houseAdvertisement/CreateHouse.vue
 
 Prompt: Manejo de datos en el backend para el Post
+
+
+# 6
+
+Archivo:  backend/src/main/org/ispp4/cohabify/house/House.java
+
+Prompt: error: Numeric value (12345678901234567000) out of range of long (-9223372036854775808 - 9223372036854775807)]
