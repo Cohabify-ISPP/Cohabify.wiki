@@ -19,3 +19,9 @@ Prompt: quiero que este div al hacer click te lleve a /advertisements/houses/id 
 Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
 
 Prompt: Dame el codigo completo del select v-model para una referencia de MongoDb a un lista de Tags
+
+# 3
+
+Archivo:  frontend/src/components/houseAdvertisement/CreateHouse.vue
+
+Prompt: 2024-03-02T13:15:07.376+01:00  WARN 19752 --- [nio-8080-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authentication.BadCredentialsException: Bad credentials]
