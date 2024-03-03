@@ -7,3 +7,9 @@ En esta página se registrarán los prompts de Copilot. El formato que se seguir
 Donde “ID” corresponde al número siguiente al último que haya en el documento, y servirá para hacer referencias sobre este.
 
 ---
+
+# 1
+
+Archivo: frontend/src/components/houseAdvertisement/HouseAdvertisementDetails.vue
+
+Prompt: quiero que este div al hacer click te lleve a /advertisements/houses/id cogiendo el id de advertisement
