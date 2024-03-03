@@ -2,8 +2,8 @@
 
 Aquí puedes consultar nuestras entradas para el uso de inteligencia artificial como Copilot, ChatGPT o Whisper:
 
-* [Prompts ChatGPT](https://github.com/Cohabify/Cohabify/wiki/Prompts-de-ChatGPT)
+* [Prompts of ChatGPT](https://github.com/Cohabify/Cohabify/wiki/Prompts-of-ChatGPT)
 
-* [Prompts Copilot](https://github.com/Cohabify/Cohabify/wiki/Prompts-de-Copilot)
+* [Prompts of Copilot](https://github.com/Cohabify/Cohabify/wiki/Prompts-of-Copilot)
 
 * [Transcriptions of Whisper](https://github.com/Cohabify/Cohabify/wiki/Transcriptions-of-Whisper)
