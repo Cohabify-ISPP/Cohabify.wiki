@@ -22,19 +22,19 @@ Prompt: Dame el codigo completo del select v-model para una referencia de MongoD
 
 # 3
 
-Archivo:  frontend/src/components/houseAdvertisement/CreateHouse.vue
+Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
 
 Prompt: Error = 2024-03-02T13:15:07.376+01:00  WARN 19752 --- [nio-8080-exec-7] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.security.authentication.BadCredentialsException: Bad credentials]
 
 # 4
 
-Archivo:  frontend/src/components/houseAdvertisement/CreateHouse.vue
+Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
 
 Prompt: Centrar un div
 
 # 5
 
-Archivo:  frontend/src/components/houseAdvertisement/CreateHouse.vue
+Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
 
 Prompt: Manejo de datos en el backend para el Post
 
@@ -44,3 +44,10 @@ Prompt: Manejo de datos en el backend para el Post
 Archivo:  backend/src/main/org/ispp4/cohabify/house/House.java
 
 Prompt: Error = Numeric value (12345678901234567000) out of range of long (-9223372036854775808 - 9223372036854775807)]
+
+
+# 6
+
+Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
+
+Prompt: Error = Cannot construct instance of `java.util.ArrayList` (although at least one Creator exists): no String-argument constructor/factory method to deserialize from String value ('NATURAL_GAS')] 
