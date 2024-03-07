@@ -43,3 +43,14 @@ Enlace: https://chat.openai.com/share/0744d3dc-ea41-43dd-b44d-185e24b0d177
 Archivo:frontend/src/components/houseAdvertisement/HouseAdvertisementDetails.vue
 
 Enlace: https://chat.openai.com/share/1cc49206-9a76-4f28-bf23-f85151fe87cd
+
+#7
+
+*Explicación:* Para convertir archivos pdf a markdown se han usado varios prompts, pero como todos tenían el mismo propósito creo conveniente que se guarden en conjunto.
+
+Archivos: https://github.com/Cohabify/CohabifyDocumentation/tree/S2/S2
+
+Enlaces:
+https://chat.openai.com/share/bd5c7243-17e9-425d-9088-51d75ceac09f
+https://chat.openai.com/share/7ddd0f07-6b6e-4068-9882-9672086dcfb4
+https://chat.openai.com/share/af449ebd-df80-4832-a79c-12add20a683a
