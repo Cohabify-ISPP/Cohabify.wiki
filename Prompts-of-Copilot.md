@@ -64,3 +64,9 @@ Prompt: Hazme el metodo del controller para que funcione con @PostMapping("/adve
 Archivo: frontend/src/components/houseAdvertisement/CreateHouse.vue
 
 Prompt: Haz que funcione el boton onCancel y que te pregunte si salir 
+
+# 10
+
+Archivo: frontend/src/components/houseAdvertisement/HouseAdvertisementDetails.vue
+
+Prompt: Quiero que este div tenga sus elementos a la derecha del todo
