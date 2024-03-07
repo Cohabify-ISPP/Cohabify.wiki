@@ -44,7 +44,7 @@ Archivo:frontend/src/components/houseAdvertisement/HouseAdvertisementDetails.vue
 
 Enlace: https://chat.openai.com/share/1cc49206-9a76-4f28-bf23-f85151fe87cd
 
-#7
+# 7
 
 *Explicación:* Para convertir archivos pdf a markdown se han usado varios prompts, pero como todos tenían el mismo propósito creo conveniente que se guarden en conjunto.
 
