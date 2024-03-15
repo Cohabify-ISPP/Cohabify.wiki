@@ -13,4 +13,5 @@ Donde “ID” corresponde al número siguiente al último que haya en el docume
 
 Archivo: backend/src/main/java/org/ispp4/cohabify/storage/GoogleStorageService.java
 
-Enlace: https://www.phind.com/agent?cache=cltbuje1k0000jj08cqjnsv08&source=sidebar
+Enlace: (Se ha corrompido)
+Explicación alternativa: Pregunta sobre los Buckets de google cloud y posible implementación.
