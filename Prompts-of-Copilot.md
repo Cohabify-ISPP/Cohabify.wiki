@@ -86,3 +86,13 @@ Prompt:Acualiza la tabla de contenidos para que funcione el indice  con el     -
 - [Resumen ejecutivo](#resumen-ejecutivo)
 - [Guía de Revisión de Software](#guía-de-revisión-de-software)
     - [Guía de Revisión de Software](registro)
+
+# 13
+
+Archivo: S2/Revision.md
+
+Prompt:Ponmelo en forma de tabla en markdown:     - La URL de la página de inicio: [(https://s2-cohabify.onrender.com/)](https://s2-cohabify.onrender.com/)
+    - Credenciales (usuarios y contraseñas) de al menos dos usuarios, clientes, y un administrador: Para probar los usuarios disponibles son **javgaragu90** y **manlovper90** con contraseña igual al usuario.
+    - La URL de la plataforma de implementación, con las credenciales correspondientes.
+    - La URL del repositorio de Github:
+    - La URL y las credenciales de la herramienta de seguimiento.
