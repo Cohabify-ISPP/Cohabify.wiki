@@ -76,3 +76,13 @@ Prompt: Quiero que este div tenga sus elementos a la derecha del todo
 Archivo: S2/Revision.md
 
 Prompt:Como hacer que salte a la siguiente pagina con markdown
+
+# 12
+
+Archivo: S2/Revision.md
+
+Prompt:Acualiza la tabla de contenidos para que funcione el indice  con el     -  **Registro**:  # Tabla de contenidos
+- [Tabla de contenidos](#tabla-de-contenidos)
+- [Resumen ejecutivo](#resumen-ejecutivo)
+- [Guía de Revisión de Software](#guía-de-revisión-de-software)
+    - [Guía de Revisión de Software](registro)
