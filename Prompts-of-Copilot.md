@@ -96,3 +96,9 @@ Prompt:Ponmelo en forma de tabla en markdown:     - La URL de la página de inic
     - La URL de la plataforma de implementación, con las credenciales correspondientes.
     - La URL del repositorio de Github:
     - La URL y las credenciales de la herramienta de seguimiento.
+
+# 14
+
+Archivo: S2/imagenes/GuideReviwer/outputXXXX.png
+
+Prompt:recortame el video de la demo guardando una imagenes cada 1 segundos con un comando de ffmpeg
