@@ -70,3 +70,9 @@ Prompt: Haz que funcione el boton onCancel y que te pregunte si salir
 Archivo: frontend/src/components/houseAdvertisement/HouseAdvertisementDetails.vue
 
 Prompt: Quiero que este div tenga sus elementos a la derecha del todo
+
+# 11
+
+Archivo: S2/Revision.md
+
+Prompt:Como hacer que salte a la siguiente pagina con markdown
