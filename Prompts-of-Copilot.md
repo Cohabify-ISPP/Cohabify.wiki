@@ -102,3 +102,9 @@ Prompt: Ponmelo en forma de tabla en markdown:     - La URL de la página de ini
 Archivo: S2/imagenes/GuideReviwer/outputXXXX.png
 
 Prompt: recortame el video de la demo guardando una imagenes cada 1 segundos con un comando de ffmpeg
+
+# 15
+
+Archivo: src\test\java\org\ispp4\cohabify\house/houseService.java
+
+Prompt: El numero de catastro es unico en una casa?
