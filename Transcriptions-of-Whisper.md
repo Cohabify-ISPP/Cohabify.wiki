@@ -259,3 +259,36 @@ que es el último de hoy?
 El mensaje es el último de hoy,
 más o menos el último de hoy.
 ¡Muchas gracias!
+
+#2
+
+Lugar: Tutorial de Cohabify
+
+Fecha: 01/04/2024
+
+Resultado: Hazlo de esto ¡Buenas! Bienvenidos al tutorial de cohabify y vamos a aprender primero a iniciar sesión
+con Google, que básicamente cogemos nuestra cuenta y pues podemos iniciar
+sesión sin necesidad de crearnos una propia de cohabify. Aquí podemos ver el
+perfil y podemos editarlo. Listo, ya tenemos nuestro perfil editado y ahora
+desde la barra de búsqueda pues podemos ver nuestros anuncios publicados para que
+nos busquen otros usuarios y también podemos editarlos, verlos me gusta,
+eliminarlo y este sería el formulario de creación de un anuncio.
+Ahora pasamos a anuncios de vivienda. Como podemos ver, solo los publicados nos
+pasamos a propietario y ya podemos publicar anuncios de vivienda. Vamos
+escribiendo los campos que nos piden y si ponemos un catástrofe que ya se
+encuentra registrado en la base de datos pues nos carga la casa
+automáticamente. Y aquí podemos ver ya nuestro anuncio de vivienda con todos
+los detalles, las personas que viven en él, las descripciones y los comentarios
+que en este caso aún no tenemos. Bien, pasamos ahora a la búsqueda de
+anuncios de viviendas. Aquí tenemos un poco los filtros que podemos aplicarlos
+para encontrar la vivienda que más se adapte a nuestras necesidades. En este
+caso estamos viendo nuestro propio anuncio, por eso nos deja editar y bueno
+ahora vamos a ver una vivienda que no es nuestra y como podemos ver tenemos una
+opción ahora de comentar, además de ver comentarios de otras personas. Una vez
+comentado pues aparecerá nuestro comentario en el anuncio y ahora vamos a
+ver el listado de anuncios de compañeros de piso. De igual forma, tenemos filtros
+similares a los de vivienda y podemos aplicarlos para encontrar personas. Aquí
+estamos viendo el perfil de un usuario y también podemos hacer comentarios
+sobre ese usuario y darle me gusta. Y esto sería todo lo que tenemos
+implementado hasta ahora en Coavify, espero que puedan tener una buena
+experiencia de usuarios piloto y todo feedback se agradece.
