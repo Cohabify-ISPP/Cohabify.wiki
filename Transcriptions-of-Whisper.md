@@ -260,7 +260,7 @@ El mensaje es el último de hoy,
 más o menos el último de hoy.
 ¡Muchas gracias!
 
-#2
+# 2
 
 Lugar: Tutorial de Cohabify
 
