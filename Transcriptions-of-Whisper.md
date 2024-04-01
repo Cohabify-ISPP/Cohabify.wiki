@@ -262,7 +262,7 @@ más o menos el último de hoy.
 
 # 2
 
-Lugar: Tutorial de Cohabify
+Lugar: Demo de Cohabify
 
 Fecha: 01/04/2024
 
