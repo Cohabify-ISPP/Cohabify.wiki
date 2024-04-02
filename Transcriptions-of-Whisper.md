@@ -292,3 +292,163 @@ estamos viendo el perfil de un usuario y también podemos hacer comentarios
 sobre ese usuario y darle me gusta. Y esto sería todo lo que tenemos
 implementado hasta ahora en Coavify, espero que puedan tener una buena
 experiencia de usuarios piloto y todo feedback se agradece.
+
+# 3
+
+Lugar: Feedback de clase 2 (aula H1.10)
+
+Fecha: 02/04/2024
+
+Resultado: Esa entra en vigor ya para el siguiente sprint, con lo cual por favor
+revisadlo y si hay cualquier duda destígnala. De hecho me avisaba antes Fernando al principio de la
+clase que había subido la desfile o el condición con los comentarios que nos ponemos
+los profesores para mejorar la redacción y que quede claro, o sea si tenéis cualquier tipo de
+duda destígnala y lo mejoramos más rápido. Vale, dado cuenta que para el sprint es obligatorio
+ser usuario-piloto porque como habías la duda de si era obligatorio o no obligatorio, para el sprint
+es obligatorísimo ser usuario-piloto, así que por favor que ningún grupo diga que no es obligatorio
+y si os lo dice el domingo de la tarde le voy a decir lo mismo hoy. La cosa es, ¿es obligatorio que tome un nuevo integrante?
+Es obligatorio hacer el usuario-piloto, cada grupo decide cuántos. Ahora, también os digo que si hace
+mal el usuario-piloto, es decir, por nosotros mismos, pero cuántos más usuarios-piloto, mejoraría el usuario-piloto.
+Bien, os he pasado ya, lo hice ayer, ahora es el festivo de la noche, enlace a vuestro Blue-Jade.
+Ya tenéis todo el enlace para poder acceder a vuestro dashboard de Blue-Jade con todas las prácticas
+de equipo y revisar si está haciendo bien o mal. Eso no va a incurrir nada en nota, pero si sirve
+para una agencia interna mejor por vuestra parte. Por tanto, no está mal incluso que destaqueis algo
+en la presentación de la siguiente semana de lo que habéis visto de cómo está haciendo uso de las buenas prácticas de equipo.
+Así que podéis hacer uso de esos datos para poner aquí información.
+Bien, dicho esto, ¿alguna duda? No sé, Fernando, deberías contar algo al público.
+El crédito de la prevención, que esto no va a pasar a lo que la agencia interna entregaba, porque Antonio,
+fue a Alvaro a la mediación, y cuando fui a revisar la aplicación en la semana de la semana santa,
+de esa manera pagado la cifra de tránsito, la cifra de tránsito. Claro, podía retratarla, podía lanzar
+la cifra de tránsito, porque me dijeron que en un lapso de dos días, de 50 euros me habría quedado por invención.
+¿Por qué?
+Motivo.
+Motivo, porque cada vez que se hace una consulta al front end, que se hace consulta al back end de manera cascada,
+y si vamos a tener el lanzado, como el front end, como el back end, el S2, el S2 y todo eso,
+¿Tenéis que estar pendiente a esa situación para que no pase? Por ejemplo, cuando un usuario piloto hace uso de la aplicación,
+va a estar lo mejor consiguiendo esos créditos, pues tener controlado cuánto es el gasto por uso y que esté disponible.
+Ahora, eso no va a ser motivo de suspenso, lo digo y lo anticipo desde ya.
+Eso no va a ser motivo de suspenso. Si ahora cogeis, ya os he dicho antes Fernando, si cogeis y demostráis que no se ha cambiado nada,
+se despliegue y funciona, ningún problema. Pero lo ideal es tener presente, tener en cuenta cuánto queda de crédito,
+cuánto el consumo por cada uso, para saber si va a llegar a tiempo para la revisión de los profesores.
+Yo creo que, de lo que utiliza Pepe's Giant, que es más flexible y escalable, nosotros lo hemos utilizado con máquinas virtuales,
+en las cuales tenemos un precio fijo, hay algunas que tienen un precio fijo por mes, y por ejemplo, nosotros nos cuesta 4 dólares al mes.
+Entonces, si tenemos varias necesidades, es mirar un poco las temas que tienes que aprender de Google Cloud.
+Ya, yo no voy a obligar a nada de equiparar.
+No, no hay que ir con los mismos créditos.
+No, no hay que ir con los mismos créditos.
+El crédito de Google Cloud puede tirar por máquinas virtuales.
+Vale, poder explorar la opción que usarían las máquinas virtuales en Google.
+¿Negocionó la cuenta?
+¿Negocionó la cuenta?
+¿Necesitaba...?
+Claro, en la que cambia. Ahí lo ideal, ahí el tema es grabaros en el momento en que lo estéis haciendo, cuando te haces un video.
+Yo creo que es la forma más adecuada.
+Para dejar evidencia de que no se cambia de nada y que es antes de la entrega, o grabar un video.
+y ese vídeo se sube también al día de la entrega
+ya como usted sabe perfectamente, no sé, que lo habéis podido, en vuestro caso ya no, lo vais a hacer ahora
+pero si antes de la entrega, justo antes, cuando ya todos usen el piloto o usan la aplicación
+cuando ya está el nivel de bolsa, no más que los colegios, hacéis un vídeo por que ya ha cambiado el enlace y no se veía
+por ejemplo, se me ocurre, que por su vacío
+pero vamos, si no han probado la opción de Adrián, que puede ser buena
+¿vale?
+venga, vamos
+¿no lo sabes?
+¿puedo?
+a ver, verá, sobre pasar las presentaciones a mango
+que, por lo que yo te he entendido, el hacer las presentaciones a mango
+nos sirve para tener un control de versiones más precisos
+y veis quién hace qué cambio en qué momento
+pero con las presentaciones, creo que ese repósito desaparece
+estoy muy de acuerdo, le he hecho una cosa que hablé como comprando su momento
+por correo en Semana Santa
+y no publico una noticia, porque ya bastante noticia tenía pensado hacer el lunes
+y hoy va a matar la noticia
+todos los documentos deben estar en bar down
+todos los que sean, digamos, ayuda para vosotros
+una presentación, pongo el puerto PDF
+y se enlaza desde el bar down
+¿qué más?
+los récords de clokify, que da PDF
+se enlaza desde bar down
+eso era lo lógico
+es verdad que al hacer el documento por lo mejor
+y no especifice eso exactamente
+pero la interpretación es esta
+es que os partilice la para vosotros
+hoy no tiene que pasar para nada
+siento que me ha llegado todo a mi parte
+ese tiempo invertido
+bueno, quedan menos de 10 minutitos
+vamos a hablar de qué esperamos el próximo día
+es bastante similar a lo que habéis hecho para hoy
+con algunas cositas extra
+que ahora os señalo un poquito más
+como siempre, empezamos con la parte de introducción de la presentación
+donde hay killer opener
+elevator pitch, resumen de análisis de competidores
+ahora que así os pido
+un anuncio en vídeo, al menos uno, basado en los storyboard
+y hay grupos que lo están haciendo, por lo que es perfecto
+si ya lo habéis hecho uno, pues hacedlo del otro role
+del custom agreement
+igual, hay grupos que lo han hecho más esos chicos hoy que otros
+tanto más que el mes, como el segundo grupo
+detalló muy bien los términos
+pero queremos que en ese custom agreement
+habléis de los términos de servicio
+cómo habéis evitado la acción subadlusiva
+o justificar su existencia
+había quitado de las cinco, tres, y se quedaban con dos
+justificad porque esas dos han quedado
+me ha faltado incluso por preguntas
+pricing en ese custom agreement, si procede
+el SLA
+cuánto va a resolver la incidencia
+ese tipo de cosas hay que contarlas aquí
+si eso tiene algún tipo de implicación en la implementación
+también habría que discutirlo
+las incidencias las vamos a resolver en tanto tiempo
+esto significa que después en nuestro TCO
+vamos a tener un APEX más elevado
+porque si tenemos más usuarios de este tipo
+tenemos que contarlo muy rápido, más personal de soporte
+y esto enlaza con el análisis
+o resumen de análisis del TCO
+donde recuerdo
+hace dos años, distinguiendo entre el desarrollo
+ahí hablando del APEX y del OPEX
+recordad como ya estoy haciendo muchos grupos
+la mayoría costes de github, github action y demás
+situaciones actual del coste respecto
+al total esperado que no estáis viendo en los grupos
+las estimaciones
+de a corto, medio y largo plazo
+que ya estáis viendo en todos los grupos, refinarlo un poquito más
+para que se denueva la gráfica y todo eso
+ya después ya el tema del equipo
+estructura del equipo y demás
+combinación de grimes y su estado
+no estaría mal ir poniendo no solamente de esas semanas
+sino de la evolución que algún grupo lo ha hecho
+para intentar la evolución de cómo ha ido el común de la grima
+que ya tenéis varias semanas para atrás
+podemos poner una gráfica de cómo ha ido evolucionando
+el cumplimiento de las cláusulas del común de la grima
+ahora tocaría la demo de la mitad de Bprin3
+destacando
+que queremos ver el incremento
+es algo que yo esperaba de hoy y no lo he dicho
+quiero ver el incremento, que es lo que varía de una demo a otra
+si no, no nos vamos a acordar
+hoy no nos acordamos ni de lo que era antes de Santa Ana
+hay que destacar que es lo nuevo
+y ahí es donde entra en juego lo que hablaba antes
+antes de hacer la demo, ahora vamos a hacer una demo
+en la cual vamos a ver esto, esto y esto
+concretamente nos vamos a centrar en esto
+que es lo nuevo que me tengo con respecto a la semana pasada
+es decir, ya ahí me estaré destacando que es lo que se ha modificado
+que es lo que se ha agregado
+ahí tenéis que empezar a hacer, como he dicho antes
+mejoras de UX, mejoras de experiencia de usuario
+y user experience
