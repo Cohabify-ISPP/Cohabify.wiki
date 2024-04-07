@@ -140,3 +140,11 @@ Archivo: src\test\java\org\ispp4\cohabify\house/houseService.java
 Prompt: El numero de catastro es unico en una casa?
 
 Tiempo ahorrado estimado: 5 min
+
+# 16
+
+Archivo: backend/src/main/org/ispp4/cohabify/houseAdvertisement/HouseAdvertisementController.java
+
+Prompt: contemplar que si miro mi propio anuncio no me salgan los anuncios favoritos que tengo en común conmigo mismo
+
+Tiempo ahorrado estimado: 5 min
