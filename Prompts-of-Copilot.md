@@ -183,7 +183,7 @@ Tiempo ahorrado estimado: 10 min
 
 Alucinaciones: 2
 
-# 18
+# 19
 Archivo: backend/src/main/org/ispp4/cohabify/houseAdvertisement/HouseAdvertisementService.java
 
 Prompt: Es una función que mira si el compañero de piso que estás viendo en pantalla tiene un me gusta en algún piso al que tú también le has dado me gusta
