@@ -29,6 +29,6 @@ Han sido necesarios 3 prompts.
 # 3
 
 cocina con una pila de platos sucios sin fregar muy desordena y con muy mal olor
-![image](https://github.com/Cohabify/Cohabify/assets/73230580/e0ff56b4-d5da-41b3-a96a-82b7430e3983)
+![image](https://github.com/Cohabify/Cohabify/assets/73230580/fcf0ae4e-f1c2-4c4d-a18a-adc6b69bcd63)
 
 Han sido necesarios 3 prompts.
