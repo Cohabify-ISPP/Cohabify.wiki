@@ -173,3 +173,12 @@ Prompt: Cada instancia que son 80 cuantas solicitudes o carga maxima concurrente
 Tiempo ahorrado estimado: 60 min
 
 Alucinaciones: 5
+
+# 18
+Archivo: S2_markdown/PlandePruebas.md
+
+Prompt: Que plan de App Engine se ajusta al maximo de usuarios concurrentes con 34 euros al mes:
+
+Tiempo ahorrado estimado: 10 min
+
+Alucinaciones: 2
