@@ -13,7 +13,7 @@ Donde “ID” corresponde al número siguiente al último que haya en el docume
 
 A man playing the saxophone in his bedroom loudly while his roommate covers their ears in the next room. They must be in different rooms
 
-![image](https://github.com/Cohabify/Cohabify/assets/73230580/558bfc74-6e1f-405b-80f1-071144a05e88)
+![image](https://github.com/Cohabify/Cohabify/assets/113770002/2d90055d-336e-4241-9113-061645037dba)
 
 Han sido necesarios 5 prompts.
 
