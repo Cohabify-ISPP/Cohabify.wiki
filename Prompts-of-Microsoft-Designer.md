@@ -26,9 +26,9 @@ Pasillo de una casa con la puerta de un cuarto entreabierta donde hay un hombre 
 Han sido necesarios 3 prompts.
 
 
-#3
+# 3
 
 cocina con una pila de platos sucios sin fregar muy desordena y con muy mal olor
-![image](_4227ca24-906b-4f78-9865-e491d3677a7a)
+![image](https://github.com/Cohabify/Cohabify/assets/73230580/e0ff56b4-d5da-41b3-a96a-82b7430e3983)
 
 Han sido necesarios 3 prompts.
