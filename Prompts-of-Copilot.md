@@ -164,3 +164,12 @@ Prompt: contemplar que si miro mi propio anuncio no me salgan los anuncios favor
 Tiempo ahorrado estimado: 5 min
 
 Alucinaciones: 1
+
+# 17
+Archivo: S2_markdown/PlandePruebas.md
+
+Prompt: Cada instancia que son 80 cuantas solicitudes o carga maxima concurrente aguanta en App Engine con el plan estandar F1?
+
+Tiempo ahorrado estimado: 60 min
+
+Alucinaciones: 5
