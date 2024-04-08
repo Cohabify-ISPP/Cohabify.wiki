@@ -70,3 +70,11 @@ https://chat.openai.com/share/7ddd0f07-6b6e-4068-9882-9672086dcfb4
 https://chat.openai.com/share/af449ebd-df80-4832-a79c-12add20a683a
 
 Tiempo estimado ahorrado: 1h 30 min
+
+# 8
+
+*Explicación:* Para generar una matriz de cuatro cuadrantes de esfuerzo VS rendimiento.
+
+https://chat.openai.com/share/7eeacfd8-7a8f-46ae-8fcd-3b8dba462b65
+
+Tiempo estimado ahorrado: 30 min
