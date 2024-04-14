@@ -78,3 +78,11 @@ Tiempo estimado ahorrado: 1h 30 min
 https://chat.openai.com/share/7eeacfd8-7a8f-46ae-8fcd-3b8dba462b65
 
 Tiempo estimado ahorrado: 30 min
+
+# 9
+
+*Explicación:* Para agrandar los círculos de la pantalla de inicio.
+
+https://chat.openai.com/share/b43c1008-ba48-427b-922b-8732e7bb1c0c
+
+Tiempo estimado ahorrado: 5 min
