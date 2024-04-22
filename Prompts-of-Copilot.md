@@ -191,3 +191,39 @@ Prompt: Es una función que mira si el compañero de piso que estás viendo en p
 Tiempo ahorrado estimado: 60 min
 
 Alucinaciones: 10
+
+# 20
+Archivo: apache-jmeter-5.6.3.tgz
+
+Prompt: Cual es la configuración de Gráfica en JMeter?
+
+Tiempo ahorrado estimado: 60 min
+
+Alucinaciones: 3
+
+# 21
+Archivo: apache-jmeter-5.6.3.tgz
+
+Prompt: Cual es la configuración de Gráfica en JMeter?
+
+Tiempo ahorrado estimado: 60 min
+
+Alucinaciones: 3
+
+# 22
+Archivo: S3_markdown/PlandePruebas.md
+
+Prompt:Que metodologia se usa para las pruebas unitarias? Esta es buena metodologia: Estos test se haran pruebas por cada servicio y por cada controlador
+
+Tiempo ahorrado estimado: 90 min
+
+Alucinaciones: 1
+
+# 23
+Archivo: S3_markdown/PlandePruebas.md
+
+Prompt: Planes de Publicación en Forma de Tabla
+
+Tiempo ahorrado estimado: 40 min
+
+Alucinaciones: 4
