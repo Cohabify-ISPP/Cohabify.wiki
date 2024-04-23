@@ -452,3 +452,178 @@ que es lo que se ha agregado
 ahí tenéis que empezar a hacer, como he dicho antes
 mejoras de UX, mejoras de experiencia de usuario
 y user experience
+
+# 4
+
+Lugar: Feedback de clase (aula H1.10)
+
+Fecha: 23/04/2024
+
+Resultado:Las doce y media hasta las dos y media y después por la tarde desde las tres y media hasta las cinco y media.
+Vosotros como grupo de mañana, os traeréis de doce y media a dos y media, ¿vale?
+Evidentemente van a ser presentaciones más cortitas, ahora vamos con eso, ¿vale?
+Tenéis para ensayar la presentación allí, o ensayarse a hacer vida en el cañón y demás, el lunes.
+Yo he reservado el lunes de una y media a cuatro y media, o sea un día.
+Yo comeré con Tito, me iré para allá y estaré allí pendiente para que podáis ir de una y media hasta las cuatro y media.
+Podéis ir allí, yo entiendo que lo suyo es que vayáis de una y media a dos y media el lunes de mañana a ensayar
+y que de tres y media a cuatro y media vaya el grupo de... perdón, de dos y media a tres y media vaya el grupo de tarde a ensayar.
+Bueno, cuando digo ensayar me refiero a ver si se ven bien las dispositivas en el cañón, ver si el ángulo se escucha bien, ese tipo de cosas, ¿vale?
+O sea, eso que sepa es que el lunes veinte lo vais a tener disponible, pues eso, desde la una y media hasta... yo creo que es hasta las cuatro y media.
+O tres y media o cuatro y media, el lunes.
+Y el martes, martes veintiuno, recuerdo, es de dos y media a dos y media, ¿vale?
+Y por la tarde de tres y media a cuatro y media.
+¿No es obligatorio que asistáis a la tarde? No. ¿Es recomendable? Sí.
+Yo os recomiendo que os queréis ir por la tarde y veáis el grupo de tarde también, que hay los proyectos del grupo de tarde.
+Al final del evento haremos una especie de... como un cajudo, ¿no?
+O sea, verlo al principio con un formulario de... de dos, de dos, tres, seis, cinco, algo,
+para votar el mejor presentador, votar la mejor demo, votar el inicio efectivo más efectivo, que le va a tener más efectivo.
+Eso, voy a hacer una introexista al final y haremos unos diplomitas que se oirán, que se oirán, ¿vale?
+Lo digo porque por eso es interesante que os quedeis por la tarde.
+Lo veo ahí más intenso.
+Pero no os obliga todo porque no os puedo obligar.
+Por mucho que sea una emoción, yo os puedo obligar en el tiempo de clase, las horas de clase,
+pero un horario excedo no os puedo obligar evidentemente.
+No os puede dar sentido de obligación.
+Si alguien quiere asistir y quiere... por favor, chicos, si alguien quiere asistir y quiere entregar un papel en la empresa,
+porque quiere venir por la tarde, sí o sí, vale, me lo pide y os digo que estáis oficialmente en un examen.
+Pero no os voy a obligar a priori, ¿vale?
+Bien, dicho todo esto, ¿qué esperamos el próximo día?
+Fijaos, el próximo día ya cambiamos de teléfono completamente.
+Cambiamos totalmente de teléfono.
+Os voy a pedir dos presentaciones distintas.
+Atención a eso.
+Dos presentaciones distintas.
+Repito.
+Dos presentaciones distintas.
+Una de máximo diez minutos y que va orientada a que ensayéis lo que se va a hacer ese último día de las asignaturas,
+el Work-Project Lounge,
+y el resto del tiempo, los cinco minutos restantes,
+para que deis más detalles sobre lo que es la campaña de lanzamiento de la fase de Pipeline-Project Lounge.
+¿Vale?
+Con lo cual, son dos presentaciones distintas.
+La primera es, pues eso, básicamente, el ensayo de lo que expondíais al final de las asignaturas.
+¿Vale?
+Ahora, en esa primera, en esa de diez minutos que es el ensayo del Work-Project Lounge,
+lo vamos a estructurar de la siguiente manera,
+para que ya no haya dudas en el orden y nada proyectivo.
+El mismo orden del mundo.
+¿Cuál es la estructura?
+La siguiente.
+Lo primero es que hay que ir respondiendo una serie de preguntas.
+Las preguntas no hay que poner en las clíticas,
+pero, digamos, la primera parte de la presentación
+tiene que dar respuesta de qué va el proyecto.
+¿Cómo damos respuesta a eso?
+Killer Opener,
+vídeo de usuario-cliente,
+¿vale? Máximo un minuto.
+Ahora, eso da una idea de qué va el proyecto después.
+¿Qué hace exactamente el proyecto? ¿Cómo hace eso?
+¿Demo?
+Después justo de ese anuncio.
+¿Demo?
+Considerando todo el feedback que hemos dado allá,
+de que sean datos realistas, etcétera, etcétera.
+¿Demo?
+Vale.
+Después hay que responder a la pregunta de, ¿hay competencia?
+Y poner ahí ese resumen de tabla de competidores,
+qué nos diferencia de los competidores,
+dejar clara la diferencia.
+Después hay que responder a, ¿quién hay detrás?
+El equipo, el equipo de desarrollo.
+Después hay que responder a, ¿podría ser rentable este proyecto?
+Y ahí viene el principal aspecto del modelo de negocios,
+con los planes de precios,
+con resumen de costes,
+que hemos estado más o menos viendo aquí,
+resumen de plan de negocios, al fin y al cabo, ¿vale?
+Oportunidades de inversión,
+y ahí sería interesante poner una cosa nueva,
+os voy a pedir una nueva,
+que es hacer un anuncio para inversores.
+Es decir, cuando estamos hablando de si podría ser rentable
+el proyecto, es cuando hablamos de todo esto,
+de los costes, de los posibles beneficios futuros,
+y ahora ponemos el anuncio de inversores.
+Es decir, alguien que esté interesado en invertir en nuestro proyecto,
+¿qué le podemos ofrecer?
+En ese anuncio de inversores ya vemos cómo lo planteáis,
+pero lo ideal es poner en ese anuncio un poquito inicial de qué va el proyecto,
+porque está orientado a que algún inversor lo vea,
+vea de qué va el proyecto muy rápidamente,
+y después deis opciones de inversión.
+Si inviertes tanto, en tanto tiempo recuperarás algo de ese estilo, ¿vale?
+Así que dadle vueltas de cómo os sales.
+Y la última pregunta que queda es,
+¿dónde puedo ver más información?,
+que es lo que ya ponemos al final,
+de un link a la landing page con un QR,
+datos de contacto, y demás, ¿vale?
+Con lo cual, ese es el modelo de presentación
+que haréis el último día del océano,
+y ese es de 10 minutos que tenemos que ir entallando desde el próximo día, ¿vale?
+Claro, como tenemos que hacer cosas de marketing,
+pues toda información sobre el plan de marketing
+en la siguiente presentación de 5 minutos, ¿vale?
+Entonces, en esa presentación, ¿cómo se puede estructurar?
+Pues hablar del plan de marketing,
+primero, modelo de segmentación del mercado,
+considerándome que es una teórica que os publiqué ayer por la tarde,
+¿vale?
+Ahí tenéis que hacer una caracterización de la audiencia
+de vuestro modelo de segmentación,
+a quien va dirigido, al menos con dos personas,
+como se llaman los perfiles de personas
+que hay en esos modelos de segmentación del mercado, ¿vale?
+Después de ese modelo de segmentación del mercado,
+tendréis que hablar algo sobre si vais a hacer algún tipo de optimización SEO,
+la optimización en buscadores y demás,
+que para las claves serían.
+Después de esto, hablar algo de campaña de lanzamiento,
+algo de qué acciones haríais de esa campaña de lanzamiento
+previo al World Project Land,
+a corto plazo, ¿vale?
+Ahí pensar en promociones,
+acciones de impulso de apreciación inicial,
+cosas parecidas a lo que alcanté a Ostea,
+pero quizás más orientado al cliente,
+más que al usuario final, ¿no?
+Pensar en cómo vais a atraer clientes rápidamente
+a vuestros proyectos, ¿de acuerdo?
+Pensar en partnership.
+Hubo un año, por ejemplo, que dos proyectos de asignaturas,
+uno de tarde y uno de mañana, se asociaron
+y uno potenciaba al otro y el otro al uno
+con un par de acciones de marketing muy curiosas, ¿vale?
+Y después de ahí, community management, ¿vale?
+Hablar de objetivos de community management,
+que también se habla en la píldora teórica
+sobre este tema, objetivos que rendéis
+en las redes sociales,
+planning de cuándo se van a hacer las publicaciones
+en las redes sociales, quién es el responsable
+o responsables de esas publicaciones,
+cuántas impresiones que se llama,
+queréis conseguir con esas publicaciones
+en redes sociales, ¿vale?
+Todo esto afecta al coste,
+así que todo ese coste de marketing
+tendréis que tenerlo en cuenta también
+en coste del marketing,
+ponéis un poquito los costes que lleva todo eso, ¿vale?
+A partir de ahí, si hay algún anuncio
+que no habéis puesto en la primera presentación
+de 10 minutos, pero queréis ponerla
+en alguno de los roles, bien del usuario,
+bien del cliente, bien del inversor,
+en esta presentación también se podría poner
+para comentarlo, ¿vale?
+Eso es.
+Básicamente esa es la idea.
+Y bueno, el uso de las IAS, ¿vale?
+Porque como para todo esto también
+hay que hacer uso de las IAS, también miradlo.
+Y no os voy a dar un segundo título,
+quiero enseñar una cosa,
+¿verdad qué pasaba?
